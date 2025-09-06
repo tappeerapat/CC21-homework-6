@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="styles.css">
+    <title>Homework6</title>
+</head>
+<body>
+    <div class="main-content">
+        <header>
+            <div class="container">
+                <!-- navigation -->
+                <nav class="nav">
+                    <button class="hamburger" onclick="toggleMenu()">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                    <ul id="nav-menu">
+                        <li><a href="./works.html">Works</a></li>
+                        <li><a href="./blog.html">Blog</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <section class="intro">
+                <div class="container">
+                    <h1>Hi, I am John,<br> Creative Technologist</h1>
+                    <p class="intro-p">Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet<br> sint. Velit officia consequat duis enim velit mollit. Exercitation veniam<br> consequat sunt nostrud amet.</p>
+                    <button>Download Resume</button>
+                    
+                </div>
+                <div class="img">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/1/18/Mark_Zuckerberg_F8_2019_Keynote_%2832830578717%29_%28cropped%29.jpg" alt="john">
+                </div>
+            </section>
+    <!-- reccent post -->
+            <!-- left post card -->
+            <section class="recent-post">
+            <div class="section-header">
+                    <h2>Recent posts</h2>
+                    <a href="#" class="view-all">View all</a>
+                </div>  
+                <div class="card-container">
+                <div class="card-one">
+                    <h2>Making a design system from <br>scratch</h2>
+                    <div class="card-one-design">
+                        <span>12 Feb 2020</span> | <span>Design, Pattern</span>
+                    </div>
+                    <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.</p>
+                </div> <!--card one end-->
+                <!-- right post card -->
+                <div class="card-two">
+                    <h2>Creating pixel perfect icons in<br> Figma</h2>
+                    <div class="card-two-design">
+                        <span>12 Feb 2020</span> | <span>Design, Pattern</span>
+                    </div>
+                    <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.</p>
+                </div> <!--card two end-->
+            </div>
+            </section>
+        
+
+        <!--  featured work-->
+        <div class="featured-works">      
+            <div class="section-header2">
+              <h2>Featured works</h2>
+            </div>
+            <div class="list">
+              <div class="list-item">
+                <img
+                  src="https://miro.medium.com/v2/resize:fit:1400/1*rQ3d_dKG7V2JhX8SrUjs6g.png"
+                  alt="Designing Dashboards"
+                />
+                <div class="details">
+                  <h3>Designing Dashboards</h3>
+                  <div class="timeline">
+                    <span class="year">2020</span>
+                    <span class="type">Dashboard</span>
+                  </div>
+                  <p>
+                    Amet minim mollit non deserunt ullamco est sit aliqua dolor do
+                    amet sint. Velit officia consequat duis enim velit mollit.
+                    Exercitation veniam consequat sunt nostrud amet.
+                  </p>
+                </div>
+              </div>
+              <div class="list-item">
+                <img
+                  src="https://cdn.dribbble.com/userupload/25033545/file/original-3f16453d1854d9a8fa7119f32c0e5978.png?resize=1504x1128&vertical=center"
+                  alt="Vibrant Portraits of 2020"
+                />
+                <div class="details">
+                  <h3>Vibrant Portraits of 2020</h3>
+                  <div class="timeline">
+                    <span class="year">2018</span>
+                    <span class="type">Illustration</span>
+                  </div>
+                  <p>
+                    Amet minim mollit non deserunt ullamco est sit aliqua dolor do
+                    amet sint. Velit officia consequat duis enim velit mollit.
+                    Exercitation veniam consequat sunt nostrud amet.
+                  </p>
+                </div>
+              </div>
+              <div class="list-item">
+                <img
+                  src="https://i0.wp.com/voiceforuk.org/wp-content/uploads/2025/05/a5117cdca561b38768fbe6667854fc00641b25fb.png?fit=800,600&ssl=1"
+                  alt="36 Days of Malayalam type"
+                />
+                <div class="details">
+                  <h3>36 Days of Malayalam type</h3>
+                  <div class="timeline">
+                    <span class="year">2018</span>
+                    <span class="type">Typography</span>
+                  </div>
+                  <p>
+                    Amet minim mollit non deserunt ullamco est sit aliqua dolor do
+                    amet sint. Velit officia consequat duis enim velit mollit.
+                    Exercitation veniam consequat sunt nostrud amet.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- -----------------footer -->
+          <footer>
+            <div class="container-footer">
+              <div class="social-icons">
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+              </div>
+              <p class="footer-p">Copyright ©2020 All rights reserved </p>
+            </div>
+          </footer>
+        </header>
+    </div>
+  
+    </div>
+    
+    
+</body>
+</html>
